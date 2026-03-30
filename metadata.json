@@ -1,0 +1,5 @@
+{
+  "name": "Milk Tea POS System",
+  "description": "A real-time POS system for milk tea and snacks with mobile ordering and PC dashboard.",
+  "requestFramePermissions": []
+}
