@@ -147,6 +147,8 @@ if (categoryCount.count === 0) {
     insertCategory.run('Cafe');
     insertCategory.run('Sữa Tươi');
     insertCategory.run('Ăn vặt');
+    insertCategory.run('Topping');
+    insertCategory.run('Đồng giá');
 
     const insertProduct = db.prepare(
         'INSERT INTO products (name, price, category_id) VALUES (?, ?, ?)'
@@ -228,6 +230,21 @@ if (categoryCount.count === 0) {
     insertProduct.run('Mì Cay Gà', 39000, 6);
     insertProduct.run('Mì Cay Xúc Xích', 35000, 6);
     insertProduct.run('Mì Cay Bò', 42000, 6);
+
+    insertProduct.run('Trân Châu Đen', 5000, 7);
+    insertProduct.run('Trân Châu Trắng', 5000, 7);
+    insertProduct.run('Kem Muối', 6000, 7);
+    insertProduct.run('Kem Trứng', 6000, 7);
+    insertProduct.run('Pudding Dưa Lưới Khoai Môn', 5000, 7);
+    insertProduct.run('Kem Trứng Dừa Nướng', 7000, 7);
+    insertProduct.run('Khúc Bạch', 7000, 7);
+    insertProduct.run('Pudding Trứng', 7000, 7);
+
+    insertProduct.run('Trà Sữa Truyền Thống M', 12000, 8);
+    insertProduct.run('Trà Sữa Hoa Đậu Biếc M', 12000, 8);
+    insertProduct.run('Trà Sữa Lài Ngọc Hoa M', 12000, 8);
+    insertProduct.run('Trà Sữa Thái Xanh M', 12000, 8);
+    insertProduct.run('Up Size', 4000, 8);
 
 
     // Admin info
